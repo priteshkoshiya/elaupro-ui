@@ -1,0 +1,13 @@
+.accordion-button{
+  padding: 0;
+  font-weight: 700!important;
+
+  &:not(.collapsed){
+    background-color: transparent;
+    box-shadow: none;
+  }
+  &:focus{
+    border-color:transparent;
+    box-shadow: none;
+  }
+}

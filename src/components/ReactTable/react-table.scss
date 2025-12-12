@@ -1,0 +1,50 @@
+.sort-icn {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  width: 10px;
+  height: 10px;
+
+  &:before {
+    content: "";
+    width: 0;
+    height: 0;
+    border-width: 0 3px 4px 3px;
+    border-color: transparent transparent #5c6682 transparent;
+    border-style: solid;
+  }
+  &:after {
+    content: "";
+    width: 0;
+    height: 0;
+    border-width: 4px 3px 0 3px;
+    border-color: #5c6682 transparent transparent transparent;
+    border-style: solid;
+  }
+
+  &.c-up {
+    &:after {
+      border-color: #ff4e3e transparent transparent transparent;
+    }
+  }
+  &.c-down {
+    &:before {
+      border-color: transparent transparent #ff4e3e transparent;
+    }
+  }
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+
+table {
+  tbody tr {
+    height: 50px;
+  }
+
+  td {
+    vertical-align: middle;
+  }
+}
